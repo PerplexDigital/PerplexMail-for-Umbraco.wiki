@@ -1,3 +1,5 @@
+The package can best be downloaded from: https://our.umbraco.org/projects/backoffice-extensions/perplexmail-for-umbraco/
+
 Nowadays it is almost unthinkable to have a website that does not send out any emails. For example most websites have a basic form for submitting contact information which in turn sends out an email to the owner of the website and sometimes to the visitor as well.
 
 This package gives content editors full control over these emails. You can edit the content, you can view which mails are sent and you can totally personalize an e-mail.
